@@ -15,6 +15,7 @@ body {
     radial-gradient(700px 400px at 100% 0%, rgba(192, 132, 252, 0.12), transparent 60%),
     var(--color-bg);
   color: #ede9fe;
+  color-scheme: dark; /* calendário e selects nativos no tema escuro */
   min-height: 100vh;
 }
 
